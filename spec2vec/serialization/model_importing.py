@@ -32,18 +32,17 @@ class Word2VecLight:
 
         def build(self) -> KeyedVectors:
             keyed_vectors = KeyedVectors(self.vector_size)
-            keyed_vectors.__dict__ = self.__dict__
+            keyed_vectors.__dict__.update(self.__dict__)
             keyed_vectors.vectors = self.weights
             return keyed_vectors
 
         def from_dict(self, dictionary: dict):
-            expected_keys = {"vector_size", "__numpys", "__scipys", "__ignoreds", "__recursive_saveloads",
-                             "index_to_key", "norms", "key_to_index", "__weights_format"} #, "mapfile_path"
-            if dictionary.keys() == expected_keys:
-                self.__dict__ = dictionary
-            elif expected_keys.symmetric_difference(dictionary.keys()) == {"next_index"}:  # backward compatibility
-                dictionary.pop("next_index")
-                self.__dict__ = dictionary
+            required_keys = {"vector_size", "index_to_key", "norms", "key_to_index", "__weights_format"}
+            optional_keys = {"__numpys", "__scipys", "__ignoreds", "__recursive_saveloads",
+                             "mapfile_path", "next_index"}
+            keys = dictionary.keys()
+            if required_keys <= keys <= (required_keys | optional_keys):
+                self.__dict__.update(dictionary)
             else:
                 raise ValueError("The keys of model's dictionary representation do not match the expected keys.")
             return self

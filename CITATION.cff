@@ -1,76 +1,115 @@
-# YAML 1.2
----
-abstract: "Word2Vec based similarity measure of mass spectrometry data."
-authors:
-  -
-    affiliation: "Netherlands eScience Center"
-    family-names: Huber
-    given-names: Florian
-    orcid: "https://orcid.org/0000-0002-3535-9406"
-  -
-    affiliation: "Wageningen University and Research"
-    family-names: Hooft
-    name-particle: van der
-    given-names: Justin J. J.
-    orcid: "https://orcid.org/0000-0002-9340-5511"
-  -
-    affiliation: "Netherlands eScience Center"
-    family-names: Spaaks
-    given-names: Jurriaan H.
-    orcid: "https://orcid.org/0000-0002-7064-4069"
-  -
-    affiliation: "Netherlands eScience Center"
-    family-names: Diblen
-    given-names: Faruk
-    orcid: "https://orcid.org/0000-0002-0989-929X"
-  -
-    affiliation: "Netherlands eScience Center"
-    family-names: Verhoeven
-    given-names: Stefan
-    orcid: "https://orcid.org/0000-0002-5821-2060"
-  -
-    affiliation: "Netherlands eScience Center"
-    family-names: Geng
-    given-names: Cunliang
-    orcid: "https://orcid.org/0000-0002-1409-8358"
-  -
-    affiliation: "Netherlands eScience Center"
-    family-names: Meijer
-    given-names: Christiaan
-    orcid: "https://orcid.org/0000-0002-5529-5761"
-  -
-    affiliation: "University of Glasgow"
-    family-names: Rogers
-    given-names: Simon
-    orcid: "https://orcid.org/0000-0003-3578-4477"
-  -
-    affiliation: "Netherlands eScience Center"
-    family-names: Belloum
-    given-names: Adam
-    orcid: "https://orcid.org/0000-0001-6306-6937"
-  -
-    affiliation: "Netherlands eScience Center"
-    family-names: Spreeuw
-    given-names: Hanno
-    orcid: "https://orcid.org/0000-0002-5057-0322"
-  -
-    affiliation: "Netherlands eScience Center"
-    family-names: de Jonge
-    given-names: Niek
-    orcid: "https://orcid.org/0000-0002-3054-6210"
-  -
-    affiliation: "ICS, Masaryk University"
-    family-names: Skoryk
-    given-names: Maksym
-    orcid: "https://orcid.org/0000-0003-2056-8018"
-
 cff-version: 1.2.0
-keywords:
-  - Word2Vec
-  - "similarity measures"
-  - "mass spectrometry"
-license: "Apache-2.0"
-message: "If you use this software, please cite it using these metadata."
-repository-code: "https://github.com/iomega/spec2vec"
 title: spec2vec
-...
+message: >-
+  If you use spec2vec in your research, please cite the preferred publication below.
+  To cite the software itself, use the project-level software authors listed here.
+type: software
+# Project-level software authors, alphabetically by full family name.
+authors:
+  - family-names: Belloum
+    given-names: Adam
+    orcid: https://orcid.org/0000-0001-6306-6937
+  - family-names: de Jonge
+    given-names: Niek F.
+    affiliation: Wageningen University & Research
+    orcid: https://orcid.org/0000-0002-3054-6210
+  - family-names: Diblen
+    given-names: Faruk
+    orcid: https://orcid.org/0000-0002-0989-929X
+  - family-names: Geng
+    given-names: Cunliang
+    orcid: https://orcid.org/0000-0002-1409-8358
+  - family-names: Hecht
+    given-names: Helge
+    affiliation: RECETOX, Masaryk University
+    orcid: https://orcid.org/0000-0001-6744-996X
+  - family-names: Huber
+    given-names: Florian
+    affiliation: Centre for Digitalisation and Digitality, Düsseldorf University
+      of Applied Sciences
+    orcid: https://orcid.org/0000-0002-3535-9406
+  - family-names: Meijer
+    given-names: Christiaan
+    orcid: https://orcid.org/0000-0002-5529-5761
+  - family-names: Pollmann
+    given-names: Julian
+    affiliation: Centre for Digitalisation and Digitality, Düsseldorf University
+      of Applied Sciences
+    orcid: https://orcid.org/0009-0004-3784-0019
+  - family-names: Rogers
+    given-names: Simon
+    orcid: https://orcid.org/0000-0003-3578-4477
+  - family-names: Skoryk
+    given-names: Maksym
+    orcid: https://orcid.org/0000-0003-2056-8018
+  - family-names: Spaaks
+    given-names: Jurriaan H.
+    orcid: https://orcid.org/0000-0002-7064-4069
+  - family-names: Spreeuw
+    given-names: Hanno
+    orcid: https://orcid.org/0000-0002-5057-0322
+  - family-names: van der Hooft
+    given-names: Justin J. J.
+    affiliation: Wageningen University & Research; University of Johannesburg
+    orcid: https://orcid.org/0000-0002-9340-5511
+  - family-names: Verhoeven
+    given-names: Stefan
+    orcid: https://orcid.org/0000-0002-5821-2060
+repository-code: https://github.com/iomega/spec2vec
+url: https://spec2vec.readthedocs.io/en/latest/
+abstract: >-
+  spec2vec is an open-source Python library for learning spectral embeddings and
+  calculating similarity between tandem mass spectra (MS/MS). It adapts Word2Vec
+  to learn relationships between fragment ions and neutral losses from collections
+  of spectra. The resulting embeddings support efficient spectral similarity calculations
+  for applications such as spectral library searching, structural analogue retrieval,
+  and molecular networking. The library integrates with matchms and supports training
+  and applying spectral embedding models.
+keywords:
+  - Python
+  - mass spectrometry
+  - tandem mass spectrometry
+  - computational mass spectrometry
+  - spectral similarity
+  - spectral embeddings
+  - Word2Vec
+  - machine learning
+  - metabolomics
+  - spectral library search
+  - molecular networking
+license: Apache-2.0
+preferred-citation:
+  type: article
+  title: 'Spec2Vec: Improved mass spectral similarity scoring through learning of
+    structural relationships'
+  authors:
+    - family-names: Huber
+      given-names: Florian
+      orcid: https://orcid.org/0000-0002-3535-9406
+    - family-names: Ridder
+      given-names: Lars
+      orcid: https://orcid.org/0000-0002-7635-9533
+    - family-names: Verhoeven
+      given-names: Stefan
+      orcid: https://orcid.org/0000-0002-5821-2060
+    - family-names: Spaaks
+      given-names: Jurriaan H.
+      orcid: https://orcid.org/0000-0002-7064-4069
+    - family-names: Diblen
+      given-names: Faruk
+      orcid: https://orcid.org/0000-0002-0989-929X
+    - family-names: Rogers
+      given-names: Simon
+      orcid: https://orcid.org/0000-0003-3578-4477
+    - family-names: van der Hooft
+      given-names: Justin J. J.
+      orcid: https://orcid.org/0000-0002-9340-5511
+  journal: PLOS Computational Biology
+  volume: 17
+  issue: 2
+  notes: Article number e1008724
+  year: 2021
+  month: 2
+  date-published: '2021-02-16'
+  doi: 10.1371/journal.pcbi.1008724
+  url: https://doi.org/10.1371/journal.pcbi.1008724

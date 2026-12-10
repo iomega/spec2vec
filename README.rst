@@ -31,8 +31,8 @@ If you use **spec2vec** for your research, please cite the following references:
 
 Huber F, Ridder L, Verhoeven S, Spaaks JH, Diblen F, Rogers S, van der Hooft JJJ, (2021) "Spec2Vec: Improved mass spectral similarity scoring through learning of structural relationships". PLoS Comput Biol 17(2): e1008724. `doi:10.1371/journal.pcbi.1008724 <https://doi.org/10.1371/journal.pcbi.1008724>`_
 
-(and if you use **matchms** as well:
-F. Huber, S. Verhoeven, C. Meijer, H. Spreeuw, E. M. Villanueva Castilla, C. Geng, J.J.J. van der Hooft, S. Rogers, A. Belloum, F. Diblen, J.H. Spaaks, (2020). "matchms - processing and similarity evaluation of mass spectrometry data". Journal of Open Source Software, 5(52), 2411, https://doi.org/10.21105/joss.02411 )
+And if you use **matchms** as well:   
+Julian Pollmann, Niek F. de Jonge, Luca Cappelletti, Roman Bushuiev, Adriano Rutz, Rosina Torres Ortega, Tornike Onoprishvili, Marco Visani, Pierre-Marie Allard, Justin J.J. van der Hooft, Helge Hecht, and Florian Huber (2026), https://chemrxiv.org/doi/full/10.26434/chemrxiv.15013584/v1
 
 Thanks!
 

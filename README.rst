@@ -89,9 +89,8 @@ installation, examples, and the API reference.
 Compatibility
 =============
 
-The upcoming Spec2Vec 0.10.0 compatibility release supports **matchms 1.0**
-(including ``1.0.0.dev1``) while retaining support for matchms 0.x.  It keeps
-**Gensim 4.4**, the existing Word2Vec model format, and the Spec2Vec embedding
+Spec2Vec 0.10.0 and higher support **matchms 1.0** while retaining support for matchms 0.x.
+It keeps **Gensim 4.4**, the existing Word2Vec model format, and the Spec2Vec embedding
 algorithm. Replacing Gensim is outside the scope of this release.
 
 Spec2Vec currently supports Python **3.10--3.13**. For reproducible workflows,

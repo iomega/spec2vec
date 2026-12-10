@@ -213,7 +213,7 @@ class Spec2Vec(BaseSimilarity):
         if array_type == "sparse":
             # Only needed for the old matchms scoring API.
             from sparsestack import \
-                StackedSparseArray  # pylint: disable=import-outside-toplevel
+                StackedSparseArray  # pylint: disable=import-outside-toplevel,import-error
             sparse = StackedSparseArray(len(references), len(queries))
             sparse.add_dense_matrix(similarities, "")
             return sparse

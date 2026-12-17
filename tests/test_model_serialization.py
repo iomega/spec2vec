@@ -157,9 +157,19 @@ def test_export_model(tmp_path, new_model):
     assert Path.exists(outfile_weights)
 
 
-@pytest.mark.skip
 def test_import_model(new_model_on_disk):
     model_path, weights_path, expected = new_model_on_disk
 
     actual = import_model(model_path, weights_path)
-    assert actual == expected
+
+    assert isinstance(actual, Word2VecLight)
+    assert actual.wv.vector_size == expected.wv.vector_size
+    assert actual.wv.key_to_index == expected.wv.key_to_index
+    assert actual.wv.index_to_key == expected.wv.index_to_key
+    np.testing.assert_array_equal(actual.wv.vectors, expected.wv.vectors)
+
+    spectrum_1 = Spectrum(mz=np.linspace(0, 9, 10), intensities=np.ones(10, dtype=float), metadata={})
+    spectrum_2 = Spectrum(mz=np.linspace(1, 10, 10), intensities=np.ones(10, dtype=float), metadata={})
+    assert Spec2Vec(actual).pair(spectrum_1, spectrum_2) == pytest.approx(
+        Spec2Vec(expected).pair(spectrum_1, spectrum_2)
+    )
